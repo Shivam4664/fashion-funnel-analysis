@@ -107,7 +107,7 @@ These are hypotheses, not findings:
     python generate_data.py
     python analyze.py
 
-`queries.sql` has the funnel and segment queries. `dashboard/Funnel_Dashboard.twbx` opens in Tableau and includes its data.
+`queries.sql` has the funnel and segment queries. `dashboard/Funnel_Dashboard_1.twbx` opens in Tableau and includes its data.
 
 ## Limitations
 - Synthetic data with clear planted effects; real data would be noisier.
