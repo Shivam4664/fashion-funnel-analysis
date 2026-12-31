@@ -1,0 +1,6 @@
+stage,sessions,from_previous_pct,lost
+1. visited,100000,,
+2. viewed,72110,72.1,27890.0
+3. carted,25457,35.3,46653.0
+4. checkout,15376,60.4,10081.0
+5. purchased,9472,61.6,5904.0
